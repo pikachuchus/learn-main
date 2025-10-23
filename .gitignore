@@ -1,0 +1,6 @@
+# 项目排除路径
+/learn_server-master/ape-admin/target/
+/learn_server-master/ape-common/target/
+/learn_server-master/ape-framework/target/
+/learn_server-master/ape-generator/target/
+/learn_server-master/ape-system/target/
